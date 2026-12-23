@@ -1,0 +1,13 @@
+import numpy as np
+salary = np.array([25000, 36000, 35000, 40000, 45000])
+
+total = np.sum(salary)
+average = np.mean(salary)
+salary_range = np.max(salary) - np.min(salary)
+
+print("Employee Salaries:", salary)
+print("Total Salary:", total)
+print("Average Salary:", average)
+print("Salary Range:", salary_range)
+print("25ad363")
+print("keerthika")
